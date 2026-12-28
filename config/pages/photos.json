@@ -1,7 +1,7 @@
 {
   "title": "Photos",
   "layout": "gallery",
-  "tags" : ["All", "Birds", "Nature", "Lego"],
+  "tags" : ["All", "Birds", "Nature", "Lego", "Street"],
   "intro": "A collection of my photos. New photos added regularly.",
   "photos": [
     {
@@ -38,6 +38,111 @@
       "title": "Mallard Swimming",
       "date": "2026-06-07",
       "tags": ["Birds", "Nature"]
+    },
+    {
+      "src": "images/clay_pot_cafe.png",
+      "caption": "A customer waiting outside the Clay Pot Caf\u00e9 in Boston's Chinatown at night",
+      "title": "Clay Pot Caf\u00e9 at Night",
+      "date": "2026-11-19",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/gaga_seafood.png",
+      "caption": "Pedestrians crossing in front of GaGa Seafood Restaurant in Boston's Chinatown",
+      "title": "GaGa Seafood Restaurant",
+      "date": "2026-11-19",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/mays_cake_house.png",
+      "caption": "A graffiti-covered storefront sign for May's Cake House in Chinatown",
+      "title": "May's Cake House",
+      "date": "2026-11-19",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/park_st_church_steeple.png",
+      "caption": "The illuminated steeple of Park Street Church rising above downtown Boston at night",
+      "title": "Park Street Church Steeple",
+      "date": "2026-11-19",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/lonely_chair.png",
+      "caption": "A single chair sits behind a glass door, lit by a dim yellow light",
+      "title": "Lonely Chair",
+      "date": "2026-11-24",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/man_alone-2.png",
+      "caption": "A quiet nighttime view down a Chinatown street lit by the Jade Garden sign",
+      "title": "Jade Garden at Night",
+      "date": "2026-11-24",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/scooter_1.jpg",
+      "caption": "A figure riding through a dim Boston alley at night",
+      "title": "Alleyway at Night",
+      "date": "2026-12-15",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/wheelchair_1-2.jpg",
+      "caption": "An empty wheelchair sits beneath the trees in a park at night, string lights glowing in the background",
+      "title": "Empty Wheelchair at Night",
+      "date": "2026-12-15",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/wall_1-2.jpg",
+      "caption": "A minimalist study of a brick building corner against a vivid blue sky",
+      "title": "Brick Wall and Blue Sky",
+      "date": "2026-12-15",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/ticket_booth_1.jpg",
+      "caption": "The vintage ticket booth outside Fenway Park",
+      "title": "Fenway Park Ticket Booth",
+      "date": "2026-12-22",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/williams_statue_1.jpg",
+      "caption": "The statue of Ted Williams and a young fan outside Fenway Park",
+      "title": "Ted Williams Statue",
+      "date": "2026-12-22",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/me_in_bus_1.jpg",
+      "caption": "A reflected self-portrait taken while waiting at an MBTA bus stop",
+      "title": "Self-Portrait at a Bus Stop",
+      "date": "2026-12-22",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/jackie_1.jpg",
+      "caption": "Retired numbers and player banners on the brick wall outside Fenway Park",
+      "title": "Fenway Park Retired Numbers",
+      "date": "2026-12-22",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/dk_bike_1.jpg",
+      "caption": "A green bike locked up next to a DraftKings trash bin ad on the sidewalk",
+      "title": "Bike and DraftKings Ad",
+      "date": "2026-12-22",
+      "tags": ["Street"]
+    },
+    {
+      "src": "images/ketchup_cart_1.jpg",
+      "caption": "A hot dog and ice cream cart outside the Red Sox Team Store near Fenway Park",
+      "title": "Hot Dog Cart Near Fenway",
+      "date": "2026-12-22",
+      "tags": ["Street"]
     }
   ]
 }
